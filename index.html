@@ -1,31 +1,26 @@
 <!doctype html>
-<html lang="en" data-mode="shinobi">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      Yadiel O. Valentín Cabán — Tulip Engineer &amp; System Information
-      Graduate
+      Yadiel Valentín Cabán — Tulip Engineer &amp; Information Systems
     </title>
     <meta
       name="description"
-      content="Portfolio of Yadiel O. Valentín Cabán, Tulip Engineer and full-stack web developer."
+      content="Portfolio of Yadiel Valentín Cabán, Tulip Engineer working in digital manufacturing and information systems."
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div id="chakraProgress" class="chakra-progress" aria-hidden="true"></div>
-
-    <div id="chakraPulse" class="chakra-pulse" aria-hidden="true"></div>
-
     <header class="navbar">
       <div class="container nav-inner">
-        <a href="#top" class="brand" aria-label="Yadiel Valentín Home">
+        <a href="#page-top" class="brand" aria-label="Yadiel Valentín Home">
           <span class="hitai-ate" aria-hidden="true">
             <svg width="46" height="22" viewBox="0 0 72 32" fill="none">
               <defs>
                 <linearGradient
-                  id="metalPlateGrad"
+                  id="brand-metal-gradient"
                   x1="0"
                   y1="0"
                   x2="72"
@@ -43,7 +38,7 @@
                 width="69"
                 height="28"
                 rx="5"
-                fill="url(#metalPlateGrad)"
+                fill="url(#brand-metal-gradient)"
                 stroke="#4B5563"
                 stroke-width="1.2"
               />
@@ -80,40 +75,17 @@
 
         <div class="nav-controls">
           <button
-            id="cmdTrigger"
+            id="language-toggle"
             class="ctrl-btn"
-            aria-label="Open Command Palette"
+            aria-label="Toggle Language"
           >
-            <span>⌘</span>
-            <span class="kbd-hint">Ctrl + K</span>
-          </button>
-          <button id="langToggle" class="ctrl-btn" aria-label="Toggle Language">
             EN / ES
-          </button>
-          <button
-            id="modeToggle"
-            class="ctrl-btn ctrl-btn-mode"
-            aria-label="Toggle Visual Mode"
-          >
-            <svg
-              class="shuriken-icon"
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1ZM12 9.4A2.6 2.6 0 1 0 12 14.6A2.6 2.6 0 1 0 12 9.4Z"
-              />
-            </svg>
-            <span id="modeLabel">Shinobi</span>
           </button>
         </div>
       </div>
     </header>
 
-    <main id="top" class="container">
+    <main id="page-top" class="container">
       <section class="hero">
         <svg
           class="hero-seal-watermark"
@@ -160,9 +132,7 @@
 
         <div class="hero-content">
           <div class="hero-meta">
-            <span class="dossier-id" data-i18n-mode="hero_badge"
-              >// DOSSIER_ID: 2026-PR</span
-            >
+            <span class="hero-location">Añasco, Puerto Rico</span>
             <span class="status-pill">
               <span class="status-dot"></span>
               <span data-i18n="hero_status">Open to Opportunities</span>
@@ -171,16 +141,13 @@
 
           <h1 class="hero-name">Yadiel O. Valentín Cabán</h1>
           <p class="hero-title" data-i18n="hero_title">
-            Tulip Engineer &amp; System Information Graduate
+            Tulip Engineer · Information Systems
           </p>
           <p class="hero-summary" data-i18n="hero_summary">
-            Hi, I am Yadiel — an Information Systems graduate from Puerto Rico
-            who enjoys turning messy processes into clean, organized digital
-            systems. Right now, I work in digital manufacturing building
-            Electronic Batch Records in Tulip, and on the side I like exploring
-            databases, basic data dashboards, and web tools. I am always
-            learning, asking questions, and looking for practical ways to solve
-            problems with technology.
+            I’m Yadiel, from Añasco, Puerto Rico. I work on turning paper-heavy
+            manufacturing steps into clear digital workflows in Tulip. Outside
+            of work, I build web projects to keep learning and make information
+            easier to use.
           </p>
 
           <div class="hero-actions">
@@ -221,14 +188,12 @@
         <div class="bento-grid" aria-label="Quick Profile Highlights">
           <div class="bento-card">
             <div class="bento-header">
-              <span class="bento-label" data-i18n="bento1_label"
-                >Location &amp; Status</span
-              >
+              <span class="bento-label" data-i18n="bento1_label">Based in</span>
             </div>
             <p class="bento-value">Añasco, Puerto Rico</p>
             <div class="bento-meta-list">
               <span data-i18n="bento1_lang"
-                >Bilingual (Spanish Native, English Intermediate)</span
+                >Spanish (native) · English (intermediate)</span
               >
               <span>787-598-4826</span>
             </div>
@@ -237,7 +202,7 @@
           <div class="bento-card">
             <div class="bento-header">
               <span class="bento-label" data-i18n="bento2_label"
-                >Core Tech Stack</span
+                >Tools I use</span
               >
             </div>
             <div class="bento-pills">
@@ -245,7 +210,7 @@
               <span class="pill">Node.js</span>
               <span class="pill">PostgreSQL</span>
               <span class="pill">Tulip Interfaces</span>
-              <span class="pill">Data entry</span>
+              <span class="pill">Excel</span>
               <span class="pill">HTML/CSS</span>
               <span class="pill">Git</span>
             </div>
@@ -254,18 +219,16 @@
           <div class="bento-card">
             <div class="bento-header">
               <span class="bento-label" data-i18n="bento3_label"
-                >Top Credential</span
+                >What I enjoy</span
               >
             </div>
-            <p class="bento-value">Tulip Advanced App Certified Builder</p>
+            <p class="bento-value" data-i18n="bento3_value">
+              Making complicated processes easier to follow
+            </p>
             <div class="bento-meta-list">
-              <span data-i18n="bento3_deg"
-                >B.S. in Information Systems (UAA, May 2026)</span
+              <span data-i18n="bento3_note"
+                >From a paper workflow to a useful tool</span
               >
-              <span data-i18n="bento3_cert"
-                >AI Fundamentals 2026 Certification</span
-              >
-              <span data-i18n="bento3_cert">COMPTIA Core 1 (In-Progess)</span>
             </div>
           </div>
         </div>
@@ -290,9 +253,7 @@
             </svg>
           </span>
           <span class="section-tag">01</span>
-          <h2 class="section-heading" data-i18n-mode="sec_experience">
-            Mission Log
-          </h2>
+          <h2 class="section-heading" data-i18n="sec_experience">Experience</h2>
         </div>
 
         <div class="timeline">
@@ -308,14 +269,14 @@
             <p class="timeline-org">Waters Corporation · Cayey, PR</p>
             <ul class="timeline-bullets">
               <li data-i18n="exp1_b1">
-                ​​Designed a complete system diagram for biomedicine operations
-                and digitized Electronic Batch Records(eBR) for regulated
-                purification and conjugation processes in Tulip.
+                Designed a system diagram and built Electronic Batch Records
+                (eBRs) in Tulip for regulated purification and conjugation
+                processes.
               </li>
               <li data-i18n="exp1_b2">
-                onverted SOPs into digital workflows using table queries,
-                triggers, and expressions, incorporating step verification,
-                record history, and digital signatures.
+                Turned paper SOPs into digital workflows using table queries,
+                triggers, and expressions, with step checks, record history, and
+                digital signatures.
               </li>
               <li data-i18n="exp1_b3">
                 Collaborated with area operators (SMEs), validation teams,
@@ -369,8 +330,8 @@
             </svg>
           </span>
           <span class="section-tag">02</span>
-          <h2 class="section-heading" data-i18n-mode="sec_projects">
-            Featured Missions
+          <h2 class="section-heading" data-i18n="sec_projects">
+            Things I’ve built
           </h2>
         </div>
 
@@ -378,7 +339,6 @@
           <article class="project-card">
             <div>
               <div class="project-top">
-                <span class="rank-badge" data-i18n="rank_s">Rank S</span>
                 <span class="project-type-badge" data-i18n="proj1_type"
                   >Full-Stack</span
                 >
@@ -386,15 +346,17 @@
               <h3 class="project-title" data-i18n="proj1_title">
                 DulceMomentos E-Commerce Platform
               </h3>
-              <li class="project-desc" data-i18n="proj1_desc">
-                ​​Built a storefront and admin dashboard connected to a
-                PostgreSQL database (Neon) to manage customer profiles, order
-                status timelines, and inventory.
-              </li>
-              <li class="project-desc" data-i18n="proj2_desc">
-                ​Configured separate user/admin access levels and visual SVG
-                charts to summarize customer flow.​
-              </li>
+              <p class="project-desc" data-i18n="proj1_desc">
+                Built a storefront and admin dashboard backed by PostgreSQL
+                (Neon) to manage customer profiles, order status, and inventory.
+              </p>
+              <p
+                class="project-desc project-desc-secondary"
+                data-i18n="proj1_detail"
+              >
+                Added separate customer and admin access, plus simple charts for
+                viewing order activity.
+              </p>
             </div>
             <div class="project-footer">
               <div class="bento-pills">
@@ -420,7 +382,6 @@
           <article class="project-card">
             <div>
               <div class="project-top">
-                <span class="rank-badge" data-i18n="rank_a">Rank A</span>
                 <span class="project-type-badge" data-i18n="proj2_type"
                   >SaaS / API</span
                 >
@@ -429,8 +390,8 @@
                 Ticketing System (In-Progress)
               </h3>
               <p class="project-desc" data-i18n="proj2_desc">
-                ​​Developing a ticket tracking system with Node.js and
-                PostgreSQL to log and organize client support requests.​
+                Building a ticket tracker with Node.js and PostgreSQL to keep
+                support requests organized from report to resolution.
               </p>
             </div>
             <div class="project-footer">
@@ -456,7 +417,6 @@
           <article class="project-card">
             <div>
               <div class="project-top">
-                <span class="rank-badge" data-i18n="rank_b">Rank B</span>
                 <span class="project-type-badge" data-i18n="proj3_type"
                   >Analytics</span
                 >
@@ -465,17 +425,11 @@
                 Power BI & Financial Modeling Projects (Power BI & Google
                 Sites)​
               </h3>
-              <li class="project-desc" data-i18n="proj3_desc">
-                ​​Built introductory Power BI dashboards using Power Query and
-                by importing a PostgreSQL database to configure table
-                relationships and visualize datasets.
-              </li>
-
-              <li class="project-desc" data-i18n="proj4_desc">
-                ​Created structured Microsoft Excel financial models, including
-                loan calculators and amortization schedules, showcased on Google
-                Sites.​
-              </li>
+              <p class="project-desc" data-i18n="proj3_desc">
+                Practiced building Power BI dashboards with Power Query and
+                PostgreSQL data, and made Excel loan calculators and
+                amortization schedules.
+              </p>
             </div>
             <div class="project-footer">
               <div class="bento-pills">
@@ -511,8 +465,8 @@
             </svg>
           </span>
           <span class="section-tag">03</span>
-          <h2 class="section-heading" data-i18n-mode="sec_skills">
-            Technical Affinity
+          <h2 class="section-heading" data-i18n="sec_skills">
+            Tools &amp; skills
           </h2>
         </div>
 
@@ -572,121 +526,19 @@
             </div>
           </div>
 
-          <div class="radar-card">
-            <span class="radar-title" data-i18n-mode="radar_title"
-              >Chakra / Technical Affinity Matrix</span
+          <aside class="skill-note">
+            <span class="bento-label" data-i18n="skill_note_heading"
+              >What I bring to a project</span
             >
-            <svg
-              class="radar-svg"
-              viewBox="0 0 320 300"
-              role="img"
-              aria-label="Technical Affinity 5-Axis Radar Chart"
-            >
-              <polygon
-                class="radar-grid-poly"
-                points="160,131.25 182.59,147.66 173.96,174.21 146.04,174.21 137.41,147.66"
-              />
-              <polygon
-                class="radar-grid-poly"
-                points="160,107.5 205.17,140.32 187.92,193.43 132.08,193.43 114.83,140.32"
-              />
-              <polygon
-                class="radar-grid-poly"
-                points="160,83.75 227.76,132.98 201.88,212.64 118.12,212.64 92.24,132.98"
-              />
-              <polygon
-                class="radar-grid-poly"
-                points="160,60 250.35,125.64 215.84,231.86 104.16,231.86 69.65,125.64"
-              />
-
-              <line class="radar-axis" x1="160" y1="155" x2="160" y2="60" />
-              <line
-                class="radar-axis"
-                x1="160"
-                y1="155"
-                x2="250.35"
-                y2="125.64"
-              />
-              <line
-                class="radar-axis"
-                x1="160"
-                y1="155"
-                x2="215.84"
-                y2="231.86"
-              />
-              <line
-                class="radar-axis"
-                x1="160"
-                y1="155"
-                x2="104.16"
-                y2="231.86"
-              />
-              <line
-                class="radar-axis"
-                x1="160"
-                y1="155"
-                x2="69.65"
-                y2="125.64"
-              />
-
-              <polygon
-                class="radar-data"
-                points="160,71.4 236.8,130.0 212.5,227.2 114.2,218.0 78.7,128.6"
-              />
-
-              <circle class="radar-point" cx="160" cy="71.4" r="4.2" />
-              <circle class="radar-point" cx="236.8" cy="130.0" r="4.2" />
-              <circle class="radar-point" cx="212.5" cy="227.2" r="4.2" />
-              <circle class="radar-point" cx="114.2" cy="218.0" r="4.2" />
-              <circle class="radar-point" cx="78.7" cy="128.6" r="4.2" />
-
-              <text
-                class="radar-label"
-                x="160"
-                y="42"
-                text-anchor="middle"
-                data-i18n="radar_1"
-              >
-                Backend &amp; APIs
-              </text>
-              <text
-                class="radar-label"
-                x="260"
-                y="124"
-                text-anchor="start"
-                data-i18n="radar_2"
-              >
-                Databases/SQL
-              </text>
-              <text
-                class="radar-label"
-                x="225"
-                y="252"
-                text-anchor="middle"
-                data-i18n="radar_3"
-              >
-                Digital Mfg/Tulip
-              </text>
-              <text
-                class="radar-label"
-                x="95"
-                y="252"
-                text-anchor="middle"
-                data-i18n="radar_4"
-              >
-                Frontend/JS
-              </text>
-              <text
-                class="radar-label"
-                x="60"
-                y="124"
-                text-anchor="end"
-                data-i18n="radar_5"
-              >
-                Systems Analysis
-              </text>
-            </svg>
-          </div>
+            <p data-i18n="skill_note">
+              At work, I talk with operators and quality teams, map the steps,
+              then help turn the process into a clear Tulip workflow.
+            </p>
+            <p data-i18n="skill_note_2">
+              My web projects are where I keep practicing with JavaScript,
+              Node.js, and PostgreSQL.
+            </p>
+          </aside>
         </div>
       </section>
 
@@ -778,9 +630,7 @@
             <div class="cert-item">
               <div>
                 <h4 class="cert-name">CompTIA A+ Core 1</h4>
-                <p class="cert-issuer" data-i18n="cert4_issuer">
-                  All about IT
-                </p>
+                <p class="cert-issuer" data-i18n="cert4_issuer">All about IT</p>
               </div>
               <span class="cert-badge in-progress" data-i18n="badge_in_progress"
                 >In-Progress</span
@@ -809,19 +659,19 @@
             </svg>
           </span>
           <span class="section-tag">05</span>
-          <h2 class="section-heading" data-i18n-mode="sec_contact">
+          <h2 class="section-heading" data-i18n="sec_contact">
             Summon / Contact
           </h2>
         </div>
 
         <div class="contact-card">
           <h3 class="contact-headline" data-i18n="contact_headline">
-            Let’s build something reliable.
+            Want to talk about a project or opportunity?
           </h3>
           <p class="contact-sub" data-i18n="contact_sub">
-            Open to full-stack web development, digital manufacturing (Tulip),
-            and information systems opportunities. Reach out directly via email
-            or explore my code on GitHub.
+            Open to Projects, learning technology, opportunities in digital
+            manufacturing (Tulip), and information systems. Reach out directly
+            via email or explore my code on GitHub.
           </p>
 
           <div class="contact-actions">
@@ -854,16 +704,14 @@
     <footer>
       <div class="container footer-inner">
         <p>© 2026 Yadiel O. Valentín Cabán</p>
-        <p class="footer-hint">
-          <span data-i18n="footer_hint_pre">Press</span>
-          <span class="footer-kbd">Ctrl + K</span>
-          <span data-i18n="footer_hint_post">for quick commands</span>
+        <p class="footer-hint" data-i18n="footer_note">
+          Made in Puerto Rico · Still learning, still building
         </p>
       </div>
     </footer>
 
     <button
-      id="backToTop"
+      id="back-to-top"
       class="back-to-top"
       aria-label="Back to top"
       title="Back to top"
@@ -886,43 +734,11 @@
     </button>
 
     <div
-      id="cmdBackdrop"
-      class="cmd-backdrop"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="cmdInput"
-    >
-      <div class="cmd-modal">
-        <div class="cmd-input-wrap">
-          <svg
-            class="cmd-search-icon"
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="11" cy="11" r="8" />
-            <path d="M21 21L16.65 16.65" />
-          </svg>
-          <input
-            id="cmdInput"
-            class="cmd-input"
-            type="text"
-            autocomplete="off"
-            placeholder="Type a command or search... (try 'konoha' or 'chakra')"
-          />
-          <span class="cmd-esc">ESC</span>
-        </div>
-        <div id="cmdList" class="cmd-list" role="listbox"></div>
-      </div>
-    </div>
-
-    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      id="notification-toast"
+      class="toast"
+      role="status"
+      aria-live="polite"
+    ></div>
 
     <script src="script.js" defer></script>
   </body>
